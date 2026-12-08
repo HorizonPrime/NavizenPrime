@@ -60,9 +60,9 @@
       box-shadow: 0 24px 60px -24px rgba(38, 59, 151, .35), 0 2px 6px rgba(38, 59, 151, .08);
     }
 
-    .headline { color: var(--brand-navy-deep); font-size: clamp(2.1rem, 6.2vw, 4rem); line-height: 1.08; letter-spacing: -.02em; }
+    .headline { color: var(--brand-navy-deep); font-size: clamp(2.1rem, 5vw, 4rem); line-height: 1.08; letter-spacing: -.02em; }
     .text-gradient { background: var(--brand-gradient); -webkit-background-clip: text; background-clip: text; color: transparent; }
-    .lead-text { max-width: 560px; font-size: clamp(1rem, 2.4vw, 1.15rem); line-height: 1.65; }
+    .lead-text { max-width: 560px; font-size: clamp(1rem, 2.2vw, 1rem); line-height: 1.65; }
 
     .countdown { max-width: 560px; }
     .count-box {
@@ -136,15 +136,8 @@
     </section>
 
     <!-- Countdown -->
-    <section class="countdown w-100 mt-4 mt-md-5 rise rise-3" role="timer" aria-label="Countdown to launch">
-      <div class="row row-cols-4 g-2 g-md-3">
-        <div class="col"><div class="count-box bg-white rounded-4 py-3 py-md-4"><div class="count-num font-display fw-bold" id="days">00</div><div class="count-label text-secondary text-uppercase fw-semibold mt-2">Days</div></div></div>
-        <div class="col"><div class="count-box bg-white rounded-4 py-3 py-md-4"><div class="count-num font-display fw-bold" id="hours">00</div><div class="count-label text-secondary text-uppercase fw-semibold mt-2">Hours</div></div></div>
-        <div class="col"><div class="count-box bg-white rounded-4 py-3 py-md-4"><div class="count-num font-display fw-bold" id="minutes">00</div><div class="count-label text-secondary text-uppercase fw-semibold mt-2">Minutes</div></div></div>
-        <div class="col"><div class="count-box bg-white rounded-4 py-3 py-md-4"><div class="count-num font-display fw-bold" id="seconds">00</div><div class="count-label text-secondary text-uppercase fw-semibold mt-2">Seconds</div></div></div>
-      </div>
-      <p class="small text-secondary mt-3 mb-0" id="launch-note"></p>
-    </section>
+    
+
 
     <!-- Call to action -->
     <section class="mt-4 mt-md-5 w-100 rise rise-4" aria-label="Contact">
@@ -154,6 +147,31 @@
         +91-7377-7377-90
       </a>
     </section>
+    
+    
+    <section class="countdown w-100 mt-4 mt-md-5 rise rise-3"
+         aria-label="Upcoming center address">
+
+  <div class="bg-white rounded-4 py-3 px-3 px-md-4">
+
+    <div class="d-flex flex-column gap-2">
+
+      <h5 class="font-display fw-bold mb-0 text-primary">
+       <span class="text-gradient">Center Address:</span>
+      </h5>
+
+      <p class="text-secondary mb-0"
+         style="overflow-wrap: anywhere; word-break: normal; line-height: 1.6; font-size:18px;">
+        <strong style="color: var(--brand-navy-deep);">Joyville Gurugram (Shapoorji Pallonji Joyville),<br>
+        Plot No. 115, Dwarka Expressway, Sector 102</strong>
+      </p>
+
+    </div>
+
+  </div>
+
+</section>
+
   </main>
 
   <!-- ===== Footer ===== -->
@@ -175,31 +193,6 @@
     <p class="small text-secondary mb-0">&copy; <span id="year"></span> Navizen Prime. All rights reserved.</p>
   </footer>
 
-  <script>
-    // ===== EDIT HERE: launch date (visitor's local time) =====
-    const LAUNCH_DATE = new Date("2026-12-15T10:00:00");
-
-    const $ = (id) => document.getElementById(id);
-    const pad = (n) => String(n).padStart(2, "0");
-
-    function updateCountdown() {
-      const seconds = Math.max(0, Math.floor((LAUNCH_DATE - new Date()) / 1000));
-      $("days").textContent    = pad(Math.floor(seconds / 86400));
-      $("hours").textContent   = pad(Math.floor((seconds % 86400) / 3600));
-      $("minutes").textContent = pad(Math.floor((seconds % 3600) / 60));
-      $("seconds").textContent = pad(seconds % 60);
-      if (seconds === 0) {
-        $("launch-note").textContent = "We're live, or about to be. Stay tuned!";
-      }
-    }
-
-    $("launch-note").textContent = "Launching " + LAUNCH_DATE.toLocaleDateString(undefined, {
-      day: "numeric", month: "long", year: "numeric"
-    });
-    $("year").textContent = new Date().getFullYear();
-
-    updateCountdown();
-    setInterval(updateCountdown, 1000);
-  </script>
+  
 </body>
 </html>
