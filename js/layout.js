@@ -71,7 +71,7 @@
         '<div class="offcanvas-body"><ul class="navbar-nav main mx-auto">' +
           '<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="courses.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Courses</a><ul class="dropdown-menu">' + courseMenu() + '</ul></li>' +
           '<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="index.html#modes" role="button" data-bs-toggle="dropdown" aria-expanded="false">Learning Modes</a><ul class="dropdown-menu">' +
-            '<li><a class="dropdown-item" href="index.html#modes">Offline</a></li><li><a class="dropdown-item" href="index.html#modes">Live Online</a></li><li><a class="dropdown-item" href="index.html#modes">Hybrid</a></li></ul></li>' +
+            '<li><a class="dropdown-item" href="index.html#modes">Offline</a></li><li><a class="dropdown-item" href="index.html#modes">Live Online</a></li><li><a class="dropdown-item" href="index.html#modes">Blended</a></li></ul></li>' +
           '<li class="nav-item"><a class="nav-link" href="index.html#about">Why Choose Us</a></li>' +
           '<li class="nav-item"><a class="nav-link" href="scholarship.html">Admission Test</a></li>' +
           '<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a><ul class="dropdown-menu dropdown-menu-end">' +
