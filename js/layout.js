@@ -75,7 +75,7 @@
           '<li class="nav-item"><a class="nav-link" href="index.html#about">Why Choose Us</a></li>' +
           '<li class="nav-item"><a class="nav-link" href="scholarship.html">Admission Test</a></li>' +
           '<li class="nav-item dropdown"><a class="nav-link dropdown-toggle" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">More</a><ul class="dropdown-menu dropdown-menu-end">' +
-            '<li><a class="dropdown-item" href="about.html">About Us</a></li><li><a class="dropdown-item" href="contact.html">Contact Us</a></li><li><a class="dropdown-item" href="downloads.html" target="_blank">Downloads</a></li><li><a class="dropdown-item" href="previous-year-papers.html">Previous Year Question Papers</a></ul></li>' +
+            '<li><a class="dropdown-item" href="about.html">About Us</a></li><li><a class="dropdown-item" href="contact.html">Contact Us</a></li><li><a class="dropdown-item" href="downloads.html" target="_blank">Downloads</a></li><li><a class="dropdown-item" href="upcoming-scholarship-tests.html">Upcoming Admission Test</a></li><li><a class="dropdown-item" href="previous-year-papers.html">Previous Year Question Papers</a></ul></li>' +
         '</ul><a href="contact.html#enquire" class="btn btn-accent menu-cta d-md-none">Book Free Counselling</a></div>' +
       '</div>' +
       '<div class="d-flex align-items-center gap-2 ms-auto ms-xl-0"><a href="contact.html#enquire" class="btn btn-accent d-none d-md-inline-flex">Book Free Counselling</a>' +
