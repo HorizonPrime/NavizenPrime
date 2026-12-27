@@ -100,7 +100,8 @@
       '<div class="col-6 col-lg-3"><h2 class="footer-title">Courses</h2><ul class="footer-links">' + footerCourses() + '</ul></div>' +
       '<div class="col-6 col-lg-3"><h2 class="footer-title">Quick Links</h2><ul class="footer-links">' +
         '<li><a href="about.html">About Us</a></li><li><a href="scholarship.html">NaviZen Quest</a></li>' +
-        '<li><a href="previous-year-papers.html">Previous Year Question Papers</a></li>' +
+        '<li><a href="upcoming-scholarship-tests.html">Upcoming Admission Test</a></li>' +
+		'<li><a href="previous-year-papers.html">Previous Year Question Papers</a></li>' +
         '<li><a href="index.html#faq">FAQs</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="downloads.html" target="_blank">Downloads</a></li></ul></div>' +
       '<div class="col-lg-3"><h2 class="footer-title">Stay Connected</h2><a href="contact.html#enquire" class="btn btn-accent btn-sm">Book Free Counselling</a>' +
         '<a href="tel:+917377737790" class="footer-phone">+91 7377-7377-90</a><small>Mon–Sun, 9 AM – 7 PM</small>' +
